@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "chatgpt.minecraft-font",
+  "name": "Minecraft Font",
+  "description": "Applies the Minecraft pixel font by Craftron Gaming to Discord's main text.",
+  "author": "ChatGPT",
+  "version": "1.0.0",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "discord": { "version": "*" },
+    "valenced.api.themes": { "version": "*" }
+  },
+  "dist": {
+    "script": "index.js"
+  }
+}
